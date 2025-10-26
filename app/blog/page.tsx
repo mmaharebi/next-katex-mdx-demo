@@ -98,10 +98,10 @@ This demonstrates how you can seamlessly combine markdown content with mathemati
 
 export default function BlogPage() {
   const jsonLd = generateArticleJsonLd({
-    headline: 'Mathematical Equations with MDX and KaTeX',
-    description: 'Learn how to render beautiful mathematical equations in Next.js using MDX and KaTeX',
+    headline: 'MDX + KaTeX Math Rendering Guide',
+    description: 'Learn how to render mathematical equations using KaTeX in Next.js with MDX',
     datePublished: '2025-10-26',
-    authorName: 'Your Name', // Replace with your name
+    authorName: 'Mohammadmahdi Maharebi',
   });
 
   return (

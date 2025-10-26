@@ -31,10 +31,10 @@ export function generateArticleJsonLd({
       name: 'MDX Math Blog',
       logo: {
         '@type': 'ImageObject',
-        url: 'https://your-domain.com/logo.png', // Add your logo
+        url: 'https://github.com/mahdi-maharebi/next-katex-mdx-demo/logo.png',
       },
     },
-    image: image || 'https://your-domain.com/og-image.png',
+    image: image || 'https://github.com/mahdi-maharebi/next-katex-mdx-demo/og-image.png',
     mainEntityOfPage: {
       '@type': 'WebPage',
     },

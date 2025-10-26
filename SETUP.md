@@ -2249,6 +2249,9 @@ If you're migrating from an older MDX setup:
 
 This setup guide is based on the Next.js 16 + MDX + KaTeX demo project.
 
+**Created by:** Mohammadmahdi Maharebi (mmaharebi@gmail.com)
+
+**Technologies:**
 - **Next.js:** Vercel
 - **MDX:** Unified collective
 - **KaTeX:** Khan Academy
@@ -2256,6 +2259,6 @@ This setup guide is based on the Next.js 16 + MDX + KaTeX demo project.
 
 ---
 
-**Questions or issues?** Check the troubleshooting section or open an issue in the demo repository.
+**Questions or issues?** Check the troubleshooting section or open an issue in the [demo repository](https://github.com/mahdi-maharebi/next-katex-mdx-demo).
 
 Happy blogging! 🚀📝✨

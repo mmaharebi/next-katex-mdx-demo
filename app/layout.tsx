@@ -13,20 +13,20 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://your-domain.com'), // Replace with your actual domain
+  metadataBase: new URL('https://github.com/mahdi-maharebi/next-katex-mdx-demo'),
   title: {
     default: 'MDX + KaTeX Math Blog',
     template: '%s | MDX Math Blog',
   },
   description: 'A blog demonstrating mathematical equations, KaTeX rendering, and MDX content with animations',
   keywords: ['MDX', 'KaTeX', 'Mathematics', 'LaTeX', 'Next.js', 'Blog', 'Math Equations', 'Technical Writing'],
-  authors: [{ name: 'Your Name' }], // Replace with your name
-  creator: 'Your Name',
-  publisher: 'Your Name',
+  authors: [{ name: 'Mohammadmahdi Maharebi' }],
+  creator: 'Mohammadmahdi Maharebi',
+  publisher: 'Mohammadmahdi Maharebi',
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://your-domain.com',
+    url: 'https://github.com/mahdi-maharebi/next-katex-mdx-demo',
     title: 'MDX + KaTeX Math Blog',
     description: 'A blog demonstrating mathematical equations and MDX content',
     siteName: 'MDX Math Blog',
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'MDX + KaTeX Math Blog',
     description: 'A blog demonstrating mathematical equations and MDX content',
-    creator: '@yourhandle', // Replace with your Twitter handle
+    creator: '@mahdi_maharebi',
   },
   robots: {
     index: true,

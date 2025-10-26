@@ -200,3 +200,13 @@ The project uses a custom `prose.css` file to properly style all markdown elemen
 - [KaTeX Documentation](https://katex.org/)
 - [next-mdx-remote](https://github.com/hashicorp/next-mdx-remote)
 
+## Author
+
+**Mohammadmahdi Maharebi**
+- Email: mmaharebi@gmail.com
+- GitHub: [@mahdi-maharebi](https://github.com/mahdi-maharebi)
+
+## License
+
+MIT License - feel free to use this project as a template for your own blog!
+
