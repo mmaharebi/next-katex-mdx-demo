@@ -1,0 +1,468 @@
+# Complete KaTeX & Markdown Showcase
+
+This page demonstrates **every major feature** of KaTeX mathematical typesetting and Markdown formatting.
+
+---
+
+## Typography & Formatting
+
+### Text Styles
+
+**Bold text**, *italic text*, ***bold italic***, ~~strikethrough~~, \`inline code\`, and regular text.
+
+> This is a blockquote. It can contain **bold**, *italic*, and even inline math like $E = mc^2$.
+> 
+> Multiple paragraphs work too!
+
+### Lists
+
+#### Unordered Lists
+- Item 1
+- Item 2 with $\alpha + \beta$
+  - Nested item A
+  - Nested item B with **bold**
+- Item 3
+
+#### Ordered Lists
+1. First item
+2. Second item with $\sum\limits_{i=1}^{n} i$
+   1. Sub-item 2.1
+   2. Sub-item 2.2
+3. Third item
+
+#### Block Code blocks with syntax highlighting:
+
+```python
+def add(a, b):
+    return a + b
+
+```
+```javascript
+function add(a, b) {
+    return a + b;
+}
+```
+
+---
+
+## Basic Math Operations
+
+### Inline Math
+
+Addition: $a + b$, Subtraction: $a - b$, Multiplication: $a \times b$ or $a \cdot b$, Division: $a \div b$ or $\frac{a}{b}$
+
+### Display Math
+
+$$
+a + b = c
+$$
+
+$$
+(a + b) \times (c - d) = ac - ad + bc - bd
+$$
+
+### Powers and Exponents
+
+Inline: $2^3 = 8$, $e^{i\pi} + 1 = 0$
+
+Display:
+$$
+x^2 + y^2 = r^2
+$$
+
+$$
+2^{2^{2^2}} = 65536
+$$
+
+---
+
+## Greek Letters
+
+### Lowercase
+
+$\alpha$, $\beta$, $\gamma$, $\delta$, $\epsilon$, $\varepsilon$, $\zeta$, $\eta$, $\theta$, $\vartheta$, $\iota$, $\kappa$, $\lambda$, $\mu$, $\nu$, $\xi$, $\pi$, $\varpi$, $\rho$, $\varrho$, $\sigma$, $\varsigma$, $\tau$, $\upsilon$, $\phi$, $\varphi$, $\chi$, $\psi$, $\omega$
+
+### Uppercase
+
+$\Gamma$, $\Delta$, $\Theta$, $\Lambda$, $\Xi$, $\Pi$, $\Sigma$, $\Upsilon$, $\Phi$, $\Psi$, $\Omega$
+
+### In Equations
+
+$$
+\alpha^2 + \beta^2 = \gamma^2
+$$
+
+$$
+\int_0^{\pi} \sin(\theta)\,\mathrm{d}\theta = 2
+$$
+
+---
+
+## Fractions & Roots
+
+### Simple Fractions
+
+Inline: $\frac{1}{2}$, $\frac{a}{b}$, $\frac{x^2 + y^2}{z}$
+
+Display:
+$$
+\frac{1}{2} + \frac{1}{3} = \frac{5}{6}
+$$
+
+### Nested Fractions
+
+$$
+\frac{1}{1 + \frac{1}{1 + \frac{1}{1 + \frac{1}{x}}}}
+$$
+
+### Binomial Coefficients
+
+$$
+\binom{n}{k} = \frac{n!}{k!(n-k)!}
+$$
+
+### Square Roots
+
+$\sqrt{2}$, $\sqrt{x^2 + y^2}$, $\sqrt{\frac{a}{b}}$
+
+$$
+\sqrt{x^2} = |x|
+$$
+
+### nth Roots
+
+$\sqrt[3]{8} = 2$, $\sqrt[n]{x}$
+
+---
+
+## Sums, Products & Integrals
+
+### Summation
+
+Inline: $\sum_{i=1}^{n} i = \frac{n(n+1)}{2}$
+
+Display:
+$$
+\sum_{i=1}^{n} i^2 = \frac{n(n+1)(2n+1)}{6}
+$$
+
+$$
+\sum_{i=0}^{\infty} \frac{1}{2^i} = 2
+$$
+
+### Products
+
+$$
+\prod_{i=1}^{n} i = n!
+$$
+
+### Integrals
+
+Single integral: $\int_0^1 x^2 dx = \frac{1}{3}$
+
+$$
+\int_{-\infty}^{\infty} e^{-x^2} dx = \sqrt{\pi}
+$$
+
+Double integral:
+$$
+\iint_D f(x,y) \, dA
+$$
+
+Triple integral:
+$$
+\iiint_V f(x,y,z) \, dV
+$$
+
+Line integral:
+$$
+\oint_C \mathbf{F} \cdot d\mathbf{r}
+$$
+
+### Limits
+
+$$
+\lim_{x \to 0} \frac{\sin x}{x} = 1
+$$
+
+$$
+\lim_{n \to \infty} \left(1 + \frac{1}{n}\right)^n = e
+$$
+
+---
+
+## Matrices & Arrays
+
+### Basic Matrices
+
+$$
+\begin{matrix}
+a & b \\
+c & d
+\end{matrix}
+$$
+
+### Parentheses Matrix
+
+$$
+\begin{pmatrix}
+1 & 2 & 3 \\
+4 & 5 & 6 \\
+7 & 8 & 9
+\end{pmatrix}
+$$
+
+### Brackets Matrix
+
+$$
+\begin{bmatrix}
+a_{11} & a_{12} & a_{13} \\
+a_{21} & a_{22} & a_{23} \\
+a_{31} & a_{32} & a_{33}
+\end{bmatrix}
+$$
+
+### Determinant
+
+$$
+\begin{vmatrix}
+a & b \\
+c & d
+\end{vmatrix} = ad - bc
+$$
+
+### Piecewise Functions
+
+$$
+f(x) = \begin{cases}
+x^2 & \text{if } x \geq 0 \\
+-x^2 & \text{if } x < 0
+\end{cases}
+$$
+
+---
+
+## Brackets & Delimiters
+
+### Different Bracket Types
+
+$()$ parentheses, $[]$ brackets, $\lbrace \rbrace$ braces, $||$ vertical bars, $\| \|$ double bars
+
+### Auto-sizing
+
+$$
+\left( \frac{a}{b} \right)
+$$
+
+$$
+\left[ \sum_{i=1}^n x_i \right]
+$$
+
+$$
+\left| \frac{a+b}{c+d} \right|
+$$
+
+$$
+\left\| \mathbf{v} \right\| = \sqrt{v_1^2 + v_2^2 + v_3^2}
+$$
+
+### Manual Sizing
+
+$$
+\big( \Big( \bigg( \Bigg( \quad \Bigg) \bigg) \Big) \big)
+$$
+
+---
+
+## Functions & Operators
+
+### Trigonometric Functions
+
+$\sin x$, $\cos x$, $\tan x$, $\cot x$, $\sec x$, $\csc x$
+
+$$
+\sin^2 \theta + \cos^2 \theta = 1
+$$
+
+$$
+e^{i\theta} = \cos\theta + i\sin\theta
+$$
+
+### Inverse Trigonometric
+
+$\arcsin x$, $\arccos x$, $\arctan x$
+
+### Hyperbolic Functions
+
+$\sinh x$, $\cosh x$, $\tanh x$
+
+$$
+\cosh^2 x - \sinh^2 x = 1
+$$
+
+### Logarithms
+
+$\ln x$, $\log x$, $\log_2 x$
+
+$$
+\log_b(xy) = \log_b x + \log_b y
+$$
+
+---
+
+## Aligned Equations
+
+### Basic Alignment
+
+$$
+\begin{aligned}
+f(x) &= (x+1)^2 \\
+&= x^2 + 2x + 1 \\
+&= x^2 + 2x + 1
+\end{aligned}
+$$
+
+### Maxwell's Equations
+
+$$
+\begin{aligned}
+\nabla \times \mathbf{E} &= -\frac{\partial \mathbf{B}}{\partial t} \\
+\nabla \times \mathbf{B} &= \mu_0\mathbf{J} + \mu_0\epsilon_0\frac{\partial \mathbf{E}}{\partial t} \\
+\nabla \cdot \mathbf{E} &= \frac{\rho}{\epsilon_0} \\
+\nabla \cdot \mathbf{B} &= 0
+\end{aligned}
+$$
+
+---
+
+## Special Symbols
+
+### Operators
+
+$\pm$, $\mp$, $\times$, $\div$, $\cdot$, $\ast$, $\star$, $\circ$, $\bullet$
+
+### Relations
+
+$=$, $\neq$, $\approx$, $\equiv$, $\cong$, $\sim$, $\simeq$, $\propto$
+
+$\lt$, $\gt$, $\leq$, $\geq$, $\ll$, $\gg$, $\prec$, $\succ$
+
+### Set Theory
+
+$\in$, $\notin$, $\subset$, $\supset$, $\subseteq$, $\supseteq$, $\cap$, $\cup$, $\setminus$, $\emptyset$
+
+$$
+A \cap B \subseteq A \cup B
+$$
+
+### Logic
+
+$\land$ (and), $\lor$ (or), $\neg$ (not), $\implies$ (implies), $\iff$ (if and only if), $\forall$ (for all), $\exists$ (exists)
+
+$$
+\forall x \in \mathbb{R}, \exists y \in \mathbb{R} : y > x
+$$
+
+### Arrows
+
+$\leftarrow$, $\rightarrow$, $\leftrightarrow$, $\Leftarrow$, $\Rightarrow$, $\Leftrightarrow$, $\uparrow$, $\downarrow$, $\mapsto$
+
+$$
+f: X \to Y, \quad x \mapsto f(x)
+$$
+
+### Miscellaneous
+
+$\partial$ (partial), $\nabla$ (nabla/del), $\infty$ (infinity), $\hbar$ (h-bar), $\ell$ (script l)
+
+$$
+\frac{\partial f}{\partial x}, \quad \nabla f, \quad \lim_{n \to \infty}
+$$
+
+---
+
+## Advanced Examples
+
+### Quadratic Formula
+
+$$
+x = \frac\{-b \\pm \\sqrt\{b^2 - 4ac\}\}\{2a\}
+$$
+
+### Aligned System of Equations
+
+This example shows how to align multiple equations:
+
+$$
+\begin{align}
+2x + 3y &= 6 \\
+4x - y &= 5
+\end{align}
+$$
+
+
+### Euler's Formula
+
+$$
+e^{ix} = \cos x + i \sin x
+$$
+
+### Cauchy-Schwarz Inequality
+
+$$
+\left( \sum_{k=1}^n a_k b_k \right)^2 \leq \left( \sum_{k=1}^n a_k^2 \right) \left( \sum_{k=1}^n b_k^2 \right)
+$$
+
+### Fourier Transform
+
+$$
+\hat{f}(\xi) = \int_{-\infty}^{\infty} f(x) e^{-2\pi i x \xi} dx
+$$
+
+### Taylor Series
+
+$$
+f(x) = f(a) + f'(a)(x-a) + \frac{f''(a)}{2!}(x-a)^2 + \frac{f'''(a)}{3!}(x-a)^3 + \cdots
+$$
+
+### Schrödinger Equation
+
+$$
+i\hbar \frac{\partial}{\partial t}\Psi(\mathbf{r},t) = \left[-\frac{\hbar^2}{2m}\nabla^2 + V(\mathbf{r},t)\right]\Psi(\mathbf{r},t)
+$$
+
+### Riemann Zeta Function
+
+$$
+\zeta(s) = \sum_{n=1}^{\infty} \frac{1}{n^s}
+$$
+
+---
+
+## Comprehensive Tables
+
+### Table with Math
+
+| Function | Derivative | Integral | Domain |
+|----------|------------|----------|---------|
+| $x^n$ | $nx^{n-1}$ | $\frac{x^{n+1}}{n+1} + C$ | $\mathbb{R}$ |
+| $e^x$ | $e^x$ | $e^x + C$ | $\mathbb{R}$ |
+| $\ln x$ | $\frac{1}{x}$ | $x\ln x - x + C$ | $(0, \infty)$ |
+| $\sin x$ | $\cos x$ | $-\cos x + C$ | $\mathbb{R}$ |
+| $\cos x$ | $-\sin x$ | $\sin x + C$ | $\mathbb{R}$ |
+
+### Constants Table
+
+| Constant | Symbol | Value | Description |
+|----------|--------|-------|-------------|
+| Pi | $\pi$ | $3.14159...$ | Ratio of circumference to diameter |
+| Euler's number | $e$ | $2.71828...$ | Base of natural logarithm |
+| Golden ratio | $\phi$ | $1.61803...$ | $(1 + \sqrt{5})/2$ |
+| Speed of light | $c$ | $299792458$ m/s | Maximum speed in universe |
+| Planck's constant | $h$ | $6.626 \times 10^{-34}$ J⋅s | Quantum of action |
+
+---
+
+**That's it!** This page demonstrates virtually every feature available in KaTeX and Markdown. 🎉
+
+*Created: October 26, 2025*

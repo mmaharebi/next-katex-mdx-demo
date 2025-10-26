@@ -1,0 +1,125 @@
+# Motion.js Animation Test 🎨
+
+This page demonstrates **Motion** (Framer Motion) animations integrated with **MDX**, **KaTeX math**, and **SVG graphics**.
+
+---
+
+## Animated Cards with Math
+
+Hover over these cards to see the animation!
+
+<AnimatedCard title="Quadratic Formula">
+
+The solution to $ax^2 + bx + c = 0$ is:
+
+$$
+x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+$$
+
+This formula gives us the roots of any quadratic equation.
+
+</AnimatedCard>
+
+<div className="my-8"></div>
+
+<AnimatedCard title="Euler's Identity">
+
+One of the most beautiful equations in mathematics:
+
+$$
+e^{i\pi} + 1 = 0
+$$
+
+This connects five fundamental mathematical constants: $e$, $i$, $\pi$, $1$, and $0$.
+
+</AnimatedCard>
+
+<div className="my-8"></div>
+
+<AnimatedCard title="Pythagorean Theorem">
+
+For a right triangle with sides $a$ and $b$, and hypotenuse $c$:
+
+$$
+a^2 + b^2 = c^2
+$$
+
+Inline example: In a 3-4-5 triangle, $3^2 + 4^2 = 9 + 16 = 25 = 5^2$ ✓
+
+</AnimatedCard>
+
+---
+
+## Animated SVG Graphics
+
+Hover over the SVG to see it spin and scale!
+
+<div className="flex justify-center my-12">
+  <AnimatedSVG src="/wave.svg" alt="Animated Wave" width={200} height={200} />
+</div>
+
+---
+
+## Math in Custom Component
+
+Using the `<Math>` component for client-side rendering:
+
+<AnimatedCard title="Calculus Examples">
+
+**Derivatives:**
+- <Math>{'\\frac{d}{dx}(x^n) = nx^{n-1}'}</Math>
+- <Math>{'\\frac{d}{dx}(e^x) = e^x'}</Math>
+- <Math>{'\\frac{d}{dx}(\\sin x) = \\cos x'}</Math>
+
+**Integrals:**
+
+<Math display>{'\\int_0^\\infty e^{-x^2} dx = \\frac{\\sqrt{\\pi}}{2}'}</Math>
+
+</AnimatedCard>
+
+---
+
+## Motion Features Demonstrated
+
+### 1. **Initial Animation**
+- Cards fade in and slide up on page load
+- Smooth entrance using `initial` and `animate` props
+
+### 2. **Hover Effects**
+- Scale transformation (1.03x)
+- Box shadow enhancement
+- Smooth spring animations
+
+### 3. **SVG Animations**
+- Initial scale and rotation from 0.5x and -180°
+- Hover: scale to 1.2x and rotate 360°
+- Spring physics for natural movement
+
+### 4. **Math Rendering**
+- KaTeX displays beautifully in both display and inline modes
+- Works perfectly with animated components
+- Both server-rendered (MDX) and client-rendered (Math component) work
+
+---
+
+## Complex Math Example
+
+<AnimatedCard title="Fourier Transform">
+
+The Fourier transform of a function $f(t)$ is:
+
+$$
+F(\omega) = \int_{-\infty}^{\infty} f(t) e^{-i\omega t} dt
+$$
+
+And its inverse:
+
+$$
+f(t) = \frac{1}{2\pi} \int_{-\infty}^{\infty} F(\omega) e^{i\omega t} d\omega
+$$
+
+</AnimatedCard>
+
+---
+
+**Everything works!** ✨ Motion animations, KaTeX math rendering, SVG graphics, and MDX all playing nicely together.
