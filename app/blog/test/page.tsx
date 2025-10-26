@@ -1,10 +1,15 @@
 import MDXContent from '@/components/MDXContent';
 import DemoCard from '@/components/DemoCard';
 import Math from '@/components/Math';
+import { Metadata } from 'next';
 
-export const metadata = {
+export const metadata: Metadata = {
   title: 'MDX Feature Test',
-  description: 'Testing all MDX features: headings, tables, components, and math',
+  description: 'Comprehensive testing of MDX features including headings, tables, React components, and mathematical equations',
+  keywords: ['MDX', 'Feature test', 'Components', 'Tables', 'Headings', 'Testing'],
+  alternates: {
+    canonical: '/blog/test',
+  },
 };
 
 const content = `# MDX Feature Test Page

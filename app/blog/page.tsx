@@ -1,10 +1,22 @@
 import MDXContent from '@/components/MDXContent';
 import DemoCard from '@/components/DemoCard';
 import Math from '@/components/Math';
+import { Metadata } from 'next';
+import { generateArticleJsonLd } from '@/lib/jsonld';
 
-export const metadata = {
+export const metadata: Metadata = {
   title: 'Mathematical Equations with MDX and KaTeX',
-  description: 'A demo of rendering mathematical equations in Next.js using MDX and KaTeX',
+  description: 'Learn how to render beautiful mathematical equations in Next.js using MDX and KaTeX. Explore inline math, display equations, matrices, and complex formulas.',
+  keywords: ['MDX', 'KaTeX', 'LaTeX', 'Math equations', 'Next.js', 'Mathematical notation', 'Technical blog'],
+  openGraph: {
+    title: 'Mathematical Equations with MDX and KaTeX',
+    description: 'A comprehensive guide to rendering mathematical equations in Next.js',
+    type: 'article',
+    publishedTime: new Date().toISOString(),
+  },
+  alternates: {
+    canonical: '/blog',
+  },
 };
 
 const content = `# Mathematical Equations with MDX and KaTeX
@@ -85,8 +97,19 @@ This demonstrates how you can seamlessly combine markdown content with mathemati
 `;
 
 export default function BlogPage() {
+  const jsonLd = generateArticleJsonLd({
+    headline: 'Mathematical Equations with MDX and KaTeX',
+    description: 'Learn how to render beautiful mathematical equations in Next.js using MDX and KaTeX',
+    datePublished: '2025-10-26',
+    authorName: 'Your Name', // Replace with your name
+  });
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <MDXContent 
         source={content}
         components={{

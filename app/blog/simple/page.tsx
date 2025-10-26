@@ -3,10 +3,15 @@ import DemoCard from '@/components/DemoCard';
 import Math from '@/components/Math';
 import fs from 'fs';
 import path from 'path';
+import { Metadata } from 'next';
 
-export const metadata = {
+export const metadata: Metadata = {
   title: 'Simple Article from MDX File',
-  description: 'Demonstrating loading MDX content from a file',
+  description: 'Learn how to load and render MDX content from external files in Next.js with KaTeX math support',
+  keywords: ['MDX', 'File loading', 'External content', 'Next.js', 'Tutorial'],
+  alternates: {
+    canonical: '/blog/simple',
+  },
 };
 
 export default async function SimpleArticlePage() {

@@ -3,10 +3,20 @@ import DemoCard from '@/components/DemoCard';
 import Math from '@/components/Math';
 import fs from 'fs';
 import path from 'path';
+import { Metadata } from 'next';
 
-export const metadata = {
+export const metadata: Metadata = {
   title: 'Complete KaTeX & Markdown Showcase',
-  description: 'A comprehensive demonstration of all KaTeX math features and Markdown syntax',
+  description: 'A comprehensive demonstration of all KaTeX math features including Greek letters, integrals, matrices, fractions, and advanced mathematical notation with Markdown formatting.',
+  keywords: ['KaTeX', 'LaTeX', 'Markdown', 'Math showcase', 'Greek letters', 'Integrals', 'Matrices', 'Mathematical symbols'],
+  openGraph: {
+    title: 'Complete KaTeX & Markdown Showcase',
+    description: 'Explore every KaTeX math feature and Markdown syntax in one place',
+    type: 'article',
+  },
+  alternates: {
+    canonical: '/blog/all',
+  },
 };
 
 export default async function AllFeaturesPage() {
